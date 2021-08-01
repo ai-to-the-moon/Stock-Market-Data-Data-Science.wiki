@@ -2,7 +2,7 @@ Welcome to the Stock-Market-Data-Data-Science wiki!
 
 If you're interested in the stock market and interested in data science applications, read on! 
 
-Step one in any data science endeavor is finding a good dataset and making sure it's right for you. This can be a really easy task or a really difficult one, it really depends what you're looking for. If you don't know what you're looking for, I recommend exploring free sources before you go for any paid-for services. AlphaVantage has a free API for stock market data, there are also other sources like yahoo finance or [finviz.com](finviz.com).
+Step one in any data science endeavor is finding a good dataset and making sure it's right for you. This can be a really easy task or a really difficult one, it really depends what you're looking for. If you don't know what you're looking for, I recommend exploring free sources before you go for any paid-for services. AlphaVantage has a free API for stock market data, there are also other sources like yahoo finance or [finviz.com](https://finviz.com).
 
 If you're a more experienced trader and are looking for more specific datasets, you may need to pay for the data that you're looking for. For example, if you're interested in streaming real-time data on a per second / per minute basis from a particular exchange, you'll need to subscribe to an API for this. You may be able to get one through your broker (such as through Interactive Brokers - not all brokers offer this service, however) or you could sign up for a service online (such as through Intrinio). Similarly, if you're interested in options data, you may need to pay for historical data as well (such as through optionistics).  
 
